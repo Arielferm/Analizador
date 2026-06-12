@@ -5,7 +5,7 @@
 ![language](https://img.shields.io/badge/language-JavaScript-yellow)
 ![ANTLR4](https://img.shields.io/badge/ANTLR4-grammar-orange)
 
-Proyecto académico desarrollado con **ANTLR4**, **JavaScript** y **Node.js** para construir un analizador capaz de leer, validar e interpretar un lenguaje definido mediante una gramática EBNF.
+Proyecto académico desarrollado con **ANTLR4**, **JavaScript** y **Node.js** para construir un analizador capaz de leer, validar e interpretar un lenguaje de programación definido mediante una gramática EBNF.
 
 El sistema procesa archivos con estructuras de metadatos, detectando errores y mostrando cómo un compilador o intérprete analiza un lenguaje paso a paso.
 
