@@ -114,17 +114,17 @@ node index.js ej4_incorret.txt   # ❌ error léxico + sintáctico
 ---
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arielferm/52855/main/images/1.png" width="500"/>
+  <img src="https://raw.githubusercontent.com/Arielferm/Analizador/main/images/1.png" width="500"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arielferm/52855/main/images/2.png" width="500"/>
+  <img src="https://raw.githubusercontent.com/Arielferm/Analizador/main/images/2.png" width="500"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arielferm/52855/main/images/3.png" width="500"/>
+  <img src="https://raw.githubusercontent.com/Arielferm/Analizador/main/images/3.png" width="500"/>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Arielferm/52855/main/images/4.png" width="500"/>
+  <img src="https://raw.githubusercontent.com/Arielferm/Analizador/main/images/4.png" width="500"/>
 </p>
